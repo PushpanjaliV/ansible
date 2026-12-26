@@ -1,0 +1,21 @@
+#inventory is a list of hosts that ansible server connects to
+
+192.187.56.20
+192.187.56.30
+
+[web]
+192.187.56.1
+192.187.56.2
+
+[catalogue]
+192.187.56.3
+192.187.56.4
+
+[cart]
+192.187.56.5
+192.187.56.6
+
+[roboshop:children]
+web
+catalogue                
+cart
