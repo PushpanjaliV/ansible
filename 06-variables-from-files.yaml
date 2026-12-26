@@ -1,0 +1,10 @@
+#play level variables
+- name: variables from play-1
+  hosts: localhost
+  vars_file:
+    - variables.yaml  #we can mention multiple files in the list
+
+  tasks:
+    - name: print the variables from play-1
+      ansible.builtin.debug:
+        msg: "var1={{ var1 }} course={{ course }} duration={{ duration }}"

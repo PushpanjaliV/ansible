@@ -1,0 +1,7 @@
+#mention variables in inventory file and use them in playbook
+- name: variables from play-1
+  hosts: localhost
+  tasks:
+    - name: check the variables from inventory file
+      ansible.builtin.debug:
+        msg: "var1={{ var1 }} course={{ course }} duration={{ duration }}"

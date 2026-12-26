@@ -3,6 +3,14 @@
 192.187.56.20
 192.187.56.30
 
+[localhost]
+localhost
+
+[localhost:vars]
+var1="Hello from play-1"
+course="DevOps"
+duration="12 weeks"
+
 [web]
 54.227.1.37
 

@@ -1,0 +1,24 @@
+- name: variables from prompt
+  hosts: localhost
+  vars_prompt:
+    - name: "var1"
+      prompt: "Enter the value for var1"
+      private: no  #if it is yes, the value will not be displayed on the screen while entering the value
+    - name: "course"
+      prompt: "Enter the value for course"
+      private: no
+    - name: "duration"
+      prompt: "Enter the value for duration"
+      private: no
+    - name: USERNAME
+      prompt: "Enter the value for USERNAME"
+      private: no
+    - name: PASSWORD
+      prompt: "Enter the value for PASSWORD"
+      private: yes
+
+  tasks:
+    - name: print the variables from play-1
+      ansible.builtin.debug:
+        msg: "var1={{ var1 }} course={{ course }} duration={{ duration }}"
+        msg: "Username is: {{ USERNAME }}, Password is: {{ PASSWORD }}"
