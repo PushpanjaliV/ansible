@@ -1,0 +1,15 @@
+#install multiple packages or softwares using loops
+- name: loops
+  hosts: myservers
+  become: yes
+  # connection: local
+  # gather_facts: true
+  tasks:
+  - name: install packages
+    ansible.builtin.package:
+      name: "{{item.name}}" #item is a default keyword in ansible to refer the values from loop---first time item=git, next mysql and so on...here builtin.package will install the softwares....so it will install multiple softwares one by one
+      state: "{{item.state}}"
+    loop:
+      - { name: 'git', state: 'present'} #to install
+      - { name: 'postfix', state: 'absent'}  #to remove software
+
