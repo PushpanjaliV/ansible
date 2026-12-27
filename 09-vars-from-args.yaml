@@ -5,4 +5,4 @@
     - name: print the variables from args
       ansible.builtin.debug:
         msg: 
-          - "message={{ msg }} coursename={{ course_name }} duration={{ time_duration }}"
+          - "message={{ message }} coursename={{ course_name }} duration={{ time_duration }}"

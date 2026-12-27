@@ -1,8 +1,18 @@
-- name: variables from args
+- name: variables preference
   hosts: localhostip
   connection: local
   vars_files:
     - variables.yaml  #we can mention multiple files in the list
+  vars_prompt:
+    - name: message
+      prompt: "Enter the value for message"
+      private: no
+    - name: course_name
+      prompt: "Enter the value for course_name"
+      private: no
+    - name: time_duration
+      prompt: "Enter the value for time_duration"
+      private: no
   vars:
     message: "Hello from args_vars"
     course_name: "DevOps_vars"
