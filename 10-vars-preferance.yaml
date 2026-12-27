@@ -1,8 +1,8 @@
 - name: variables preference
   hosts: localhostip
   connection: local
-  vars_files:
-    - variables.yaml  #we can mention multiple files in the list
+  # vars_files:
+  #   - variables.yaml  #we can mention multiple files in the list
   vars_prompt:
     - name: message
       prompt: "Enter the value for message"
@@ -32,6 +32,10 @@
 
 #2nd preference of taking variable values is from tasks, if we don't provide any values from command line arguments, it will show us a prompts to give values but it will take values from tasks
 #ansible-playbook -i inventory.ini 10-vars-preferance.yaml  --command without any arguments
+
+#3rd preference of taking variable values is from files, if we don't provide any values from command line arguments and tasks, it will show us a prompts to give values but it will take values from files
+
+
 
 
 

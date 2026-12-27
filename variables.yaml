@@ -3,10 +3,10 @@
     "course": "devops",
     "duration": "12 weeks",
     "var1": "Hello from play-1"
-  },
-  {
-    "message": "Hello from file_vars",
-    "course_name": "DevOps_file_vars",
-    "time_duration": "12 weeks_file_vars"
   }
+  # {
+  #   "message": "Hello from file_vars",
+  #   "course_name": "DevOps_file_vars",
+  #   "time_duration": "12 weeks_file_vars"
+  # }
 ]
