@@ -1,6 +1,7 @@
 #install multiple packages or softwares using loops
 - name: loops
   hosts: myservers
+  become: yes
   # connection: local
   # gather_facts: true
   tasks:
