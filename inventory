@@ -6,11 +6,6 @@
 [localhost]
 localhost
 
-[localhost:vars]
-var1="Hello from play-1"
-course="DevOps"
-duration="12 weeks"
-
 [web]
 54.167.86.247 ansible_user=ubuntu ansible_ssh_private_key_file=/home/ubuntu/mykey.pem
 
