@@ -1,0 +1,12 @@
+- name: loops
+  hosts: localhostip
+  connection: local
+  gather_facts: true
+  tasks:
+  - name: print persons
+    ansible.builtin.debug:
+      msg: "hello, {{item}}" #item is a default keyword in ansible to refer the values from loop---first time item=Pushpanjali, next Sreekanth and so on
+    loop:
+      - Pushpanjali
+      - Sreekanth
+      - Sai Kumar

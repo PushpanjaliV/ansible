@@ -9,7 +9,9 @@
     register: user  #user is a variable, command output will store in this variable
     ignore_errors: true #ansible will not exit even if we get errors
 
-  - name: print variable value
+    #here command is checking for user roboshop(exists or not) with command id roboshop, if it exists already...it will give rc as 0, if it is not exists....it will not give rc as 0, after id roboshop command run--the output is stored in user variable.
+
+  - name: print variable value that is output of command id roboshop
     ansible.builtin.debug:
       msg: "user output is:{{user}}"
 
@@ -20,4 +22,4 @@
   - name: create user
     ansible.builtin.user:
       name: roboshop
-    when: user.rc != 0   #condition to create user
+    when: user.rc != 0   #condition to create user, if user roboshop is not exists--will get rc as 1...so user is created 
