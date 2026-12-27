@@ -1,0 +1,15 @@
+{
+    'changed': True, 
+'stdout': '', 
+'stderr': \"id: 'roboshop': no such user\", 
+'rc': 1, 
+'cmd': ['id', 'roboshop'], 
+'start': '2026-12-27 09:19:42.724464', 
+'end': '2026-12-27 09:19:42.731186', 
+'delta': '0:00:00.006722', 
+'failed': True, 
+'msg': 'non-zero return code', 
+'stdout_lines': [], 
+'stderr_lines': [\"id: 'roboshop': no such user\"], 
+'exception': '(traceback unavailable)'
+}
