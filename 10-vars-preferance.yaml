@@ -13,10 +13,10 @@
   #   - name: time_duration
   #     prompt: "Enter the value for time_duration"
   #     private: no
-  vars:
-    message: "Hello from args_vars"
-    course_name: "DevOps_vars"
-    time_duration: "12 weeks_vars"
+  # vars:    #play-level variables
+  #   message: "Hello from args_vars"
+  #   course_name: "DevOps_vars"
+  #   time_duration: "12 weeks_vars"
   tasks:
     - name: print the variables from args
       # vars:
@@ -37,7 +37,7 @@
 
 #4th preference of taking variable values is from prompts, if we don't provide any values from command line arguments, tasks and files, it will take values from prompts
 
-#
+#5th preference of taking variable values is from play level(vars), if we don't provide any values from command line arguments, tasks, files and prompts, it will take values from play level(vars)
 
 
 
