@@ -19,7 +19,8 @@
       private: yes
 
   tasks:
-    - name: print the variables from play-1
+    - name: print the variables from prompt
       ansible.builtin.debug:
-        msg1: "var1={{ var1 }} course={{ course }} duration={{ duration }}"
-        msg2: "Username is: {{ USERNAME }}, Password is: {{ PASSWORD }}"
+        msg: 
+          - "var1={{ var1 }} course={{ course }} duration={{ duration }}"
+          - "Username is: {{ USERNAME }}, Password is: {{ PASSWORD }}"
