@@ -26,3 +26,6 @@
       ansible.builtin.debug:
         msg: 
           - "message={{ message }} coursename={{ course_name }} duration={{ time_duration }}"
+
+#first preference of taking variable values from command line arguments
+#ansible-playbook -i inventory.ini -e "message=hi" -e "course_name=devops" -e "time_duration=120hrs"  10-vars-preferance.yaml
