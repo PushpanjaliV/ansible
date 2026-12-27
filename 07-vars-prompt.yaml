@@ -1,5 +1,5 @@
 - name: variables from prompt
-  hosts: localhost
+  hosts: localhostip
   vars_prompt:
     - name: "var1"
       prompt: "Enter the value for var1"
