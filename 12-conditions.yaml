@@ -1,10 +1,10 @@
 - name: conditions
   hosts: localhostip
   tasks:
-    - name: check roboshop user exist or not
-      ansible.builtin.command: id roboshop  #command will run and stores data in variable given in register below
-      register: user  #user is a variable, command output will store in this variable
+  - name: check roboshop user exist or not
+    ansible.builtin.command: id roboshop  #command will run and stores data in variable given in register below
+    register: user  #user is a variable, command output will store in this variable
 
-    - name: print variable value
-      ansible.builtin.debug:
-        msg: "user output is:{{user}}"
+  - name: print variable value
+    ansible.builtin.debug:
+      msg: "user output is:{{user}}"
