@@ -1,7 +1,7 @@
 - name: loops
-  hosts: localhostip
-  connection: local
-  gather_facts: true
+  hosts: myservers
+  # connection: local
+  # gather_facts: true
   tasks:
   - name: print persons
     ansible.builtin.debug:
