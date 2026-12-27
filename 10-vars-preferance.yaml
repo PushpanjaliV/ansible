@@ -27,6 +27,9 @@
         msg: 
           - "message={{ message }} coursename={{ course_name }} duration={{ time_duration }}"
 
+
+#prefereces of considering variable values from different sources in ansible
+
 #first preference of taking variable values from command line arguments
 #ansible-playbook -i inventory.ini -e "message=hi" -e "course_name=devops" -e "time_duration=120hrs"  10-vars-preferance.yaml
 
@@ -39,6 +42,7 @@
 
 #5th preference of taking variable values is from play level(vars), if we don't provide any values from command line arguments, tasks, files and prompts, it will take values from play level(vars)
 
+#6th preference of taking variable values is from inventory, if we don't provide any values from command line arguments, tasks, files, prompts and play level(vars), it will take values from inventory
 
 
 
