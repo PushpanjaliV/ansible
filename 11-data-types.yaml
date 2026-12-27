@@ -1,0 +1,36 @@
+- name: data types
+  hosts: localhostip
+  connection: local
+  vars:
+    NAME: "Pushpanjali" #key value
+    AGE: 25
+    SKILLS:  #list (starts with hyphen -)
+      - "Devops"
+      - "Ansible"
+      - "Docker"
+      - "Kubernetes"
+      - "Terraform"
+      - "AWS"
+      - "Linux"
+    experience:  #experience is a map/dictionary variable, contains key-value pairs(A dictionary is a collection of multiple key-value pairs.)
+      AWS: 3
+      Devops: 6
+      Ansible: 1
+      "Docker": 2
+    trainer: true #key value
+  tasks: #list
+    - name: print key value pairs from map/dictionary variable
+      ansible.builtin.debug: #---key value pair type
+        msg: "Name={{ NAME }}"
+    
+    - name: print list
+      ansible.builtin.debug:
+        msg: "Skills List={{ SKILLS }}"
+
+    - name: print map
+      ansible.builtin.debug:
+        msg: "experience={{ experience }}"
+
+    - name: print boolean
+      ansible.builtin.debug:
+        msg: "Is he trainer={{ trainer }}"
