@@ -3,16 +3,16 @@
   connection: local
   # vars_files:
   #   - variables.yaml  #we can mention multiple files in the list
-  vars_prompt:
-    - name: message
-      prompt: "Enter the value for message"
-      private: no
-    - name: course_name
-      prompt: "Enter the value for course_name"
-      private: no
-    - name: time_duration
-      prompt: "Enter the value for time_duration"
-      private: no
+  # vars_prompt:
+  #   - name: message
+  #     prompt: "Enter the value for message"
+  #     private: no
+  #   - name: course_name
+  #     prompt: "Enter the value for course_name"
+  #     private: no
+  #   - name: time_duration
+  #     prompt: "Enter the value for time_duration"
+  #     private: no
   vars:
     message: "Hello from args_vars"
     course_name: "DevOps_vars"
@@ -34,6 +34,10 @@
 #ansible-playbook -i inventory.ini 10-vars-preferance.yaml  --command without any arguments
 
 #3rd preference of taking variable values is from files, if we don't provide any values from command line arguments and tasks, it will show us a prompts to give values but it will take values from files
+
+#4th preference of taking variable values is from prompts, if we don't provide any values from command line arguments, tasks and files, it will take values from prompts
+
+#
 
 
 
