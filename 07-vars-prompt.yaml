@@ -20,5 +20,5 @@
   tasks:
     - name: print the variables from play-1
       ansible.builtin.debug:
-        msg: "var1={{ var1 }} course={{ course }} duration={{ duration }}"
-        msg: "Username is: {{ USERNAME }}, Password is: {{ PASSWORD }}"
+        msg1: "var1={{ var1 }} course={{ course }} duration={{ duration }}"
+        msg2: "Username is: {{ USERNAME }}, Password is: {{ PASSWORD }}"
