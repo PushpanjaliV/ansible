@@ -19,13 +19,20 @@
     time_duration: "12 weeks_vars"
   tasks:
     - name: print the variables from args
-      vars:
-        message: "Hello from task_vars"
-        course_name: "DevOps_task_vars"
-        time_duration: "12 weeks_task_vars"
+      # vars:
+      #   message: "Hello from task_vars"
+      #   course_name: "DevOps_task_vars"
+      #   time_duration: "12 weeks_task_vars"
       ansible.builtin.debug:
         msg: 
           - "message={{ message }} coursename={{ course_name }} duration={{ time_duration }}"
 
 #first preference of taking variable values from command line arguments
 #ansible-playbook -i inventory.ini -e "message=hi" -e "course_name=devops" -e "time_duration=120hrs"  10-vars-preferance.yaml
+
+#2nd preference of taking variable values is from tasks, if we don't provide any values from command line arguments, it will show us a prompts to give values but it will take values from tasks
+#ansible-playbook -i inventory.ini 10-vars-preferance.yaml  --command without any arguments
+
+
+
+
