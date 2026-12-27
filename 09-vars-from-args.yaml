@@ -1,0 +1,6 @@
+- name: variables from args
+  hosts: localhost
+  tasks:
+    - name: print the variables from play-1
+      ansible.builtin.debug:
+        msg: "message={{ msg }} coursename={{ course_name }} duration={{ time_duration }}"
