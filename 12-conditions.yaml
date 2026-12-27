@@ -1,6 +1,7 @@
 - name: conditions
   hosts: localhostip
   connection: local
+  gather_facts: true
   tasks:
   - name: check roboshop user exist or not
     ansible.builtin.command: id roboshop  #command will run and stores data in variable given in register below
