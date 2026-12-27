@@ -8,6 +8,9 @@
     register: user  #user is a variable, command output will store in this variable
     ignore_errors: true #ansible will not exit even if we get errors
 
-  - name: print variable value
+  - name: print variable value/return code(rc)
     ansible.builtin.debug:
       msg: "user output is:{{user}}"
+  - name: print exit status
+    ansible.builtin.debug:
+      msg: "status is:{{user.rc}}"
