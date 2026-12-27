@@ -2,13 +2,13 @@
   hosts: localhostip
   connection: local
   vars_prompt:
-    - name: "var1"
+    - name: var1
       prompt: "Enter the value for var1"
       private: no  #if it is yes, the value will not be displayed on the screen while entering the value
-    - name: "course"
+    - name: course
       prompt: "Enter the value for course"
       private: no
-    - name: "duration"
+    - name: duration
       prompt: "Enter the value for duration"
       private: no
     - name: USERNAME
